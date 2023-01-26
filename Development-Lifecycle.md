@@ -5,6 +5,12 @@ Onze opdracht is om een object detail pagina te maken en kijken hoever jouw skil
 
 # Ontwerpen
 Bij het schetsen ging het gemakkelijk want je kan op hun website inspiratie halen voor jouw detail pagina.
+Dit was mijn eerste schets. 
+![tempImageVXWfz4](https://user-images.githubusercontent.com/112856019/214792563-24084ff5-a562-465a-be88-93688c23c3c6.gif)
+
+Paar aanpassingen gemaakt dit werd mijn definitieve schets.
+![tempImagej4IgvY](https://user-images.githubusercontent.com/112856019/214792541-ac9827f9-fbac-432d-a059-609766b55eef.gif)
+
 
 # Bouwen
 ## Html
