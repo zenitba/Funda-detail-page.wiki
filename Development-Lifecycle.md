@@ -2,6 +2,9 @@
 
 Mijn opdrachtgever was Funda. We zijn samen met 'Funda groepje' langs geweest bij Funda we hebben daar  Lars Schuitema en zijn collega ontmoet en hebben daar een briefing gehad over Funda en wat de opdracht is.
 Onze opdracht is om een object detail pagina te maken en kijken hoever jouw skills jouw kunnen brengen bij deze opdracht.
+Ik heb een debriefing geschreven.
+<img width="575" alt="Schermafbeelding 2023-03-20 om 10 01 57" src="https://user-images.githubusercontent.com/112856019/226292764-840b1510-2bc1-4031-ae58-95f8eb70d1d0.png">
+
 
 # Ontwerpen
 Bij het schetsen ging het gemakkelijk want je kan op hun website inspiratie halen voor jouw detail pagina.
